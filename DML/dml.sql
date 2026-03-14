@@ -1,0 +1,32 @@
+-- ================================================
+--  DML - SCHEMA: PRUEBA @ XEPDB1
+--  Generado: 14/03/2026
+-- ================================================
+
+-- === DATOS TARJETA ===================================
+INSERT INTO PRUEBA.TARJETA (ID, PAN, TITULAR, CEDULA, TIPO, TELEFONO, ESTADO, NUMERO_VALIDACION, FECHA_CREACION)
+VALUES (
+    'd32df9b02f0952dbe428e484bb2d49100e8d1e16889c5f3cd99ae1492d29b6cd',
+    '12345678912345678',
+    'Daniel Casallas',
+    '1022426561',
+    'CREDITO',
+    '3207666705',
+    'INACTIVA',
+    49,
+    TO_TIMESTAMP('13/03/2026 22:46:19,585263', 'DD/MM/YYYY HH24:MI:SS,FF')
+);
+
+-- === DATOS TRANSACCION ===================================
+INSERT INTO PRUEBA.TRANSACCION (ID, ID_TARJETA, NUMERO_REFERENCIA, TOTAL_COMPRA, DIRECCION_COMPRA, ESTADO, FECHA_TRANSACCION)
+VALUES (
+    1,
+    'd32df9b02f0952dbe428e484bb2d49100e8d1e16889c5f3cd99ae1492d29b6cd',
+    '123456',
+    50000,
+    'Calle 71sur 94a 48',
+    'ANULADA',
+    TO_TIMESTAMP('14/03/2026 00:34:50,189967', 'DD/MM/YYYY HH24:MI:SS,FF')
+);
+
+COMMIT;
